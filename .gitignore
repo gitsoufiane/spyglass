@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+dist/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.pcapng
+.DS_Store

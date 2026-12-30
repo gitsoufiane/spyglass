@@ -1,0 +1,4 @@
+module CSpyglass {
+    header "CSpyglass.h"
+    export *
+}

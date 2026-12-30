@@ -6,7 +6,6 @@ class Spyglass < Formula
   license "MIT"
   head "https://github.com/gitsoufiane/spyglass.git", branch: "main"
 
-  depends_on :macos
   depends_on macos: :sonoma
   depends_on xcode: ["15.0", :build]
 

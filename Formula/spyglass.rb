@@ -1,8 +1,8 @@
 class Spyglass < Formula
   desc "Native passive macOS network recorder and inspector"
   homepage "https://github.com/gitsoufiane/spyglass"
-  url "https://github.com/gitsoufiane/spyglass/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "62f6c3bc166c1b507b3a89d42ee1ee4484512b06f63309ccbc083f9c6760f5a2"
+  url "https://github.com/gitsoufiane/spyglass/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "3f9aeb2b3ec7637e4f4b2f15e54d4cb939f9a8fea50cbaece5939b57171718a3"
   license "MIT"
   head "https://github.com/gitsoufiane/spyglass.git", branch: "main"
 

@@ -20,6 +20,7 @@ class Spyglass < Formula
     cp "#{bin_dir}/SpyglassApp", app/"Contents/MacOS/SpyglassApp"
     cp "#{bin_dir}/spyglass", app/"Contents/MacOS/spyglass"
     chmod 0755, [app/"Contents/MacOS/SpyglassApp", app/"Contents/MacOS/spyglass"]
+    cp "Resources/AppIcon.icns", app/"Contents/Resources/AppIcon.icns" if File.exist?("Resources/AppIcon.icns")
 
     (app/"Contents/Info.plist").write <<~PLIST
       <?xml version="1.0" encoding="UTF-8"?>
@@ -30,6 +31,8 @@ class Spyglass < Formula
           <string>en</string>
           <key>CFBundleExecutable</key>
           <string>SpyglassApp</string>
+          <key>CFBundleIconFile</key>
+          <string>AppIcon</string>
           <key>CFBundleIdentifier</key>
           <string>local.spyglass.inspector</string>
           <key>CFBundleInfoDictionaryVersion</key>

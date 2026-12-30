@@ -10,8 +10,8 @@ class Spyglass < Formula
   depends_on xcode: ["15.0", :build]
 
   def install
-    system "swift", "build", "--disable-sandbox", "-c", "release"
-    bin_dir = Utils.safe_popen_read("swift", "build", "--disable-sandbox", "-c", "release", "--show-bin-path").strip
+    system "swift", "build", *std_swift_args
+    bin_dir = Utils.safe_popen_read("swift", "build", *std_swift_args, "--show-bin-path").strip
 
     app = prefix/"Spyglass.app"
     (app/"Contents/MacOS").mkpath
